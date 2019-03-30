@@ -13,8 +13,8 @@
 1. lcd.blink() : 커서를 깜빡임
 1. lcd.noBlink() : 커서를 깜빡이지 않음
 1. lcd.write(아스키코드값) : LCD 화면에 값을 출력, 아스키코드 입력 시 해당문자 출력
-1. 또는 다음과 같은 코드의 내용은, 시리얼모니터에 입력된 문자 그대로 lcd로 출력
-1. if (Serial.available()) {lcd.write(Serial.read());}
+   또는 다음과 같은 코드의 내용은, 시리얼모니터에 입력된 문자 그대로 lcd로 출력
+   if (Serial.available()) {lcd.write(Serial.read());}
 1. lcd.print("출력할 내용을 쓰세요") : LCD 화면에 값을 출력
 1. lcd.clear() : LCD 모든 내용 지운 다음에 커서의 위치를 (0,0)으로 옮김
 1. lcd.scrollDisplayRight() : lcd 내용을 우측으로 1칸 스크롤
