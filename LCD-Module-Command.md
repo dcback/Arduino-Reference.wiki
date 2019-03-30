@@ -1,4 +1,4 @@
-1. lcd.begin(x 좌표 개수, y 좌표개수) : LCD 모듈을 초기화 시키는 명령어, 16X2 LCD의 경우 lcd.begin(16,2)
+1. lcd.begin(x 좌표 개수, y 좌표개수) : LCD 모듈을 초기화 시키는 명령어, 16X2 LCD의 경우 lcd.begin(16,2) or lcd.begin()
 1. lcd.print(값) / lcd.print(값, 옵션) : 값 : char, byte, int, long, string / 옵션(선택적 사용) BIN,DEC,OCT,HEX(진법)
 1. set.Cursor(x 좌표, y좌표) : 커서 또는 출력 시작의 위치를 지정된 좌표로 이동
 1. lcd.init() : LCD 초기화
