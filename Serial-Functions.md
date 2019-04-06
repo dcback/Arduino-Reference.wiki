@@ -17,7 +17,7 @@ Seril.write()함수는 Sal.write()함수는 Serial.print() 함수와 마찬가�
 * 반환값
   * Long타입 숫자 반환(입력 받은 값이 숫자일 경우)하며 숫자 값이 아닐 경우 0을 반환
 * 설명<br>
-Serial.parseInt()함수는 Serial.read()함수와 기능과 유사하며 Serial.read()함수는 보내준 데이터 값을 그대로 읽어오지만 parseInt()함수는 보낸 값을 long 형태의 숫자값으로 변환 저장한다. 
+Serial.parseInt()함수는 Serial.read()함수와 기능과 유사하며 Serial.read()함수는 보내준 데이터 값을 그대로 읽어오지만 parseInt()함수는 보낸 값을 long 형태의 숫자값으로 변환 저장한다. Arduino에서만 작동하며 STM32/ESP8266은 Error는 없으나 작동하지 않는다.
 ***
 **3. Serial.parseFloat()**
 * 문법
